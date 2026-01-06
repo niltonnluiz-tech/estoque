@@ -9,7 +9,8 @@ export enum Department {
   MANAGEMENT = 'Gerência',
   CLEANING = 'Limpeza',
   MAINTENANCE = 'Manutenção',
-  ARCHIVE = 'Arquivo Central'
+  ARCHIVE = 'Arquivo Central',
+  INTERNSHIP = 'Estágio'
 }
 
 export type TransactionType = 'IN' | 'OUT';

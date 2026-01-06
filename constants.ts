@@ -1,16 +1,17 @@
 import { Department, InventoryItem } from './types';
 
 export const DEPARTMENTS = [
-  { id: Department.HR, icon: 'Users', color: 'text-pink-500' },
-  { id: Department.IT, icon: 'Cpu', color: 'text-blue-500' },
-  { id: Department.FINANCE, icon: 'BadgeDollarSign', color: 'text-green-500' },
-  { id: Department.PEDAGOGICAL, icon: 'BookOpen', color: 'text-yellow-500' },
-  { id: Department.TECH_TEAM, icon: 'Wrench', color: 'text-orange-500' },
-  { id: Department.FOOD, icon: 'Utensils', color: 'text-red-500' },
-  { id: Department.MANAGEMENT, icon: 'Briefcase', color: 'text-purple-500' },
-  { id: Department.CLEANING, icon: 'Sparkles', color: 'text-cyan-500' },
-  { id: Department.MAINTENANCE, icon: 'Hammer', color: 'text-slate-500' },
-  { id: Department.ARCHIVE, icon: 'Archive', color: 'text-amber-700' },
+  { id: Department.FOOD, icon: 'Utensils', color: 'text-red-500' }, // Alimentação
+  { id: Department.ARCHIVE, icon: 'Archive', color: 'text-amber-700' }, // Arquivo Central
+  { id: Department.TECH_TEAM, icon: 'Wrench', color: 'text-orange-500' }, // Equipe Técnica
+  { id: Department.INTERNSHIP, icon: 'GraduationCap', color: 'text-indigo-500' }, // Estágio
+  { id: Department.FINANCE, icon: 'BadgeDollarSign', color: 'text-green-500' }, // Financeiro
+  { id: Department.MANAGEMENT, icon: 'Briefcase', color: 'text-purple-500' }, // Gerência
+  { id: Department.CLEANING, icon: 'Sparkles', color: 'text-cyan-500' }, // Limpeza
+  { id: Department.MAINTENANCE, icon: 'Hammer', color: 'text-slate-500' }, // Manutenção
+  { id: Department.PEDAGOGICAL, icon: 'BookOpen', color: 'text-yellow-500' }, // Pedagógico
+  { id: Department.HR, icon: 'Users', color: 'text-pink-500' }, // Recursos Humanos
+  { id: Department.IT, icon: 'Cpu', color: 'text-blue-500' }, // TI
 ];
 
 export const INITIAL_ITEMS: InventoryItem[] = [

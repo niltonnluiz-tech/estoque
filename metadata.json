@@ -1,5 +1,5 @@
 {
-  "name": "Copy of Estoque",
+  "name": "Estoque",
   "description": "Sistema completo de controle de estoque para múltiplos departamentos (RH, TI, Financeiro, etc.) com registro de entradas, saídas e análise histórica.",
   "requestFramePermissions": []
 }
